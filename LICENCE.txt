@@ -1,0 +1,21 @@
+LICENCE D'UTILISATION DE TRÉSORS DE LA JUNGLE
+=============================================
+
+1. Objet
+Trésors de la Jungle est un jeu de plates-formes gratuit pour Windows, développé par un particulier à titre non commercial. Son utilisation est libre et gratuite.
+
+2. Absence de garantie
+Le logiciel est fourni « en l'état », sans garantie d'aucune sorte, expresse ou implicite, notamment de bon fonctionnement, d'absence d'erreurs ou d'adéquation à un usage particulier.
+
+3. Données
+Le jeu ne se connecte à aucun serveur et ne collecte ni ne transmet aucune donnée personnelle.
+
+4. Responsabilité
+Dans toute la mesure permise par la loi, l'auteur ne pourra être tenu responsable d'aucun dommage direct ou indirect résultant de l'utilisation ou de l'impossibilité d'utiliser le logiciel.
+
+5. Redistribution
+Le logiciel peut être copié et partagé gratuitement, sans modification. Il ne peut pas être vendu.
+
+6. Acceptation et droit applicable
+L'utilisateur accepte la présente licence en lançant le jeu.
+La présente licence est régie par le droit français.
