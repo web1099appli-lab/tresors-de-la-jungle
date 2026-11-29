@@ -6,7 +6,7 @@ Au cœur d'une jungle oubliée, un explorateur part à la recherche de l'or cach
 
 ## Télécharger
 
-👉 **[Dernière version](https://github.com/web1099appli-lab/tresors-de-la-jungle/releases/latest)** : `TresorsDeLaJungle-x.y.z.exe`
+👉 **[Dernière version](https://github.com/labocreationia-ui/tresors-de-la-jungle/releases/latest)** : `TresorsDeLaJungle-x.y.z.exe`
 
 Pas d'installation : téléchargez le fichier et lancez-le. Il fonctionne directement sous Windows 10 et 11 (il utilise le .NET Framework 4, déjà présent dans Windows).
 
